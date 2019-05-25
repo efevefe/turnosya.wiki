@@ -20,7 +20,7 @@ De forma de poder usar bien los comandos de git, dejo un instructivo que permita
          iv. Ejecuto:
                 git clone https ...              (Se debe pegar la URL recién copiada)
                 cd nombreDelRepositorio          (Hace que entremos a la carpeta del repositorio)
-                npm install ó yarn install         (Para instalar todas las dependencias del repositorio)
+                npm install ó yarn install       (Para instalar todas las dependencias del repositorio)
 
 2) # **MANEJO DE BRANCHES**
    Un branch es una ramificación de código, que permite tener una copia entera del código del cual se está haciendo el branching. Esto sirve mucho para no hacer modificaciones directas en el código de la rama principal, sino que sólo se hace el cambio en la nueva ramificación. Tener en cuenta que la nueva rama, no va a tener copia entera de todo el proyecto, sino solo de la rama de la cual estoy sacando esta nueva rama.
@@ -60,7 +60,7 @@ De forma de poder usar bien los comandos de git, dejo un instructivo que permita
           git stash pop
            'Si existiera algún conflicto, se debe abrir el código, donde van a esta presente el/los conflictos, y te das las opciones de solución en cada caso'
 
-2) # **HACER PUSH A REPOSITORIO ORIGINAL**
+3) # **HACER PUSH A REPOSITORIO ORIGINAL**
    Esto hace que los cambios que hayamos hecho en nuestro branch, sean visibles y accesibles en el repositorio original de la web. Puede que se suban todos los cambios o elegir sólo aquellos cambios que quiero subir.
    Los siguientes comandos se ejecutarán desde git bash
 
