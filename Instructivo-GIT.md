@@ -78,21 +78,21 @@ Todos los comandos siguientes, se van a ejecutar directamente desde git bash.
              git status             
             'En color rojo saldrán los cambios no guardados, y en verde los ya guardados. Además de diferenciar aquellos.' archivos agregados de los modificados.
        3. Ejecuto:
-            git add .                           (Se guardan todos los cambios hechos)
-            git commit -m 'Algún comentario'    (Creo el commit con todos los cambios y un comentario)
-            git push -u origin NombreDelBranch  (Se suben el/los commits hechos de un branch en específico)
+             git add .                           (Se guardan todos los cambios hechos)
+             git commit -m 'Algún comentario'    (Creo el commit con todos los cambios y un comentario)
+             git push -u origin NombreDelBranch  (Se suben el/los commits hechos de un branch en específico)
 
    **B)** Subir _solo algunos de los cambios_ hechos en un branch en específico 
 
        1. Posicionarme en el branch donde tengo los cambios hechos
        2. Para ver todos los cambios que se hicieron en el branch, ejecuto:
-            git status             
-            'En color rojo saldrán los cambios no guardados, y en verde los ya guardados. Además de diferenciar aquellos archivos agregados de los modificados.'
+             git status             
+             'En color rojo saldrán los cambios no guardados, y en verde los ya guardados. Además de diferenciar aquellos archivos agregados de los modificados.'
        3. Ejecuto:
-            git add  NombreDelArchivo           (Se agregará solo el archivo especificado)
-            'ejecutar el comando anterior tantas veces, como archivos quiera agregar'
-            git commit -m 'Algún comentario'    (Creo el commit con todos los cambios y un comentario)
-            git push -u origin NombreDelBranch  (Se suben el/los commits hechos de un branch en específico)
+             git add  NombreDelArchivo           (Se agregará solo el archivo especificado)
+             'ejecutar el comando anterior tantas veces, como archivos quiera agregar'
+             git commit -m 'Algún comentario'    (Creo el commit con todos los cambios y un comentario)
+             git push -u origin NombreDelBranch  (Se suben el/los commits hechos de un branch en específico)
 
 
 
