@@ -57,7 +57,8 @@ Todos los comandos siguientes, se van a ejecutar directamente desde git bash.
    **D)** Pasar todos los cambios hechos de un branch a otro:
 
        1. Me posiciono en el branch que tiene todos los cambios.
-       2. Me cambio al branch donde quiero que estén los cambios. Ejecuto:
+       2. Me cambio al branch donde quiero que estén los cambios. 
+       3. Ejecuto:
             git checkout NombreDelOtroBranch
 
     Si en el otro branch, también existían cambios, va a dar error el comando anterior. Se debe volver al branch donde no quiero que queden los cambios y ejecutar:
